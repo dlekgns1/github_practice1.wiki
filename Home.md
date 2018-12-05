@@ -2,7 +2,7 @@
 
 [1.QR코드 버전](https://github.com/dlekgns1/github_practice1/wiki/1.QR%EC%BD%94%EB%93%9C-%EB%B2%84%EC%A0%84)
 
-[2.QR코드 구조]
+[2.QR코드 구조](https://github.com/dlekgns1/github_practice1/wiki/2.QR%EC%BD%94%EB%93%9C-%EA%B5%AC%EC%A1%B0)
 
 [3.QR코드 Format 파헤치기]
 
