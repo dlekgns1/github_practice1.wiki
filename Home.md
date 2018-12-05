@@ -1,3 +1,10 @@
-# github_practice1
-[발전](https://github.com/dlekgns1/github_practice1/blob/master,"발전")  
+# Qr코드의 원리
+
+[1.QR코드 버전]
+
+[2.QR코드 구조]
+
+[3.QR코드 Format 파헤치기]
+
+[4.Data 읽기 및 쓰기]
 
