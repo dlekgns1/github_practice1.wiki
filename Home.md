@@ -4,7 +4,7 @@
 
 [2.QR코드 구조](https://github.com/dlekgns1/github_practice1/wiki/2.QR%EC%BD%94%EB%93%9C-%EA%B5%AC%EC%A1%B0)
 
-[3.QR코드 Format 파헤치기]
+[3.QR코드 Format 파헤치기](https://github.com/dlekgns1/github_practice1/wiki/3.QR%EC%BD%94%EB%93%9C-Format-%ED%8C%8C%ED%97%A4%EC%B9%98%EA%B8%B0)
 
 [4.Data 읽기 및 쓰기]
 
